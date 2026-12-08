@@ -8,7 +8,7 @@ I build fast, maintainable web applications with Angular, React and Node.js.
 4 years of shipping production software. Currently going deeper on system design and frontend architecture.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/faisal-n4998)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=githubpages&logoColor=white)](https://github.com/faisaln-source/portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=githubpages&logoColor=white)](https://portfolio-wavify1.vercel.app/)
 ![Open to work](https://img.shields.io/badge/Open_to-opportunities-2ea44f?style=flat-square)
 
 </div>
