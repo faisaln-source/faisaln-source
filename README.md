@@ -2,10 +2,10 @@
 
 # Faisal N
 
-**Software Engineer · Full-Stack (MEAN / MERN)**
+**Full-stack software engineer · Angular, React, Node.js · building with AI tools**
 
-I build fast, maintainable web applications with Angular, React and Node.js.
-4 years of shipping production software. Currently going deeper on system design and frontend architecture.
+I build production web, desktop and mobile apps, from a restaurant point-of-sale system to client websites and AI developer tools.
+4 years shipping software with Angular, React, TypeScript and Node.js.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/faisal-n4998)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=githubpages&logoColor=white)](https://faisaln-portfolio.vercel.app/)
@@ -15,25 +15,46 @@ I build fast, maintainable web applications with Angular, React and Node.js.
 
 ---
 
+### Products
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Restaurant POS**](https://github.com/faisaln-source/restaurant-pos) | Point-of-sale for restaurants: billing, kitchen tickets, desktop and Android apps with signed auto-updates and licensing | TypeScript, React, Node.js, Tauri, Capacitor |
+| [**Noah**](https://github.com/faisaln-source/noah) | Local video editor for gaming recordings: highlight review, timeline, AI captions, FFmpeg exports | TypeScript, React, Express |
+| [**Wavify**](https://github.com/faisaln-source/Wavify) | Music streaming web app | ASP.NET Core, TypeScript |
+
+### AI developer tools (Claude Code skills)
+
+| Project | What it does |
+| --- | --- |
+| [**Reel Maker**](https://github.com/faisaln-source/reel-maker) | AI video editor: turns raw clips into Reels, TikToks, Shorts and trailers with captions, beat sync and transitions |
+| [**Slopsight**](https://github.com/faisaln-source/slopsight) | 30 patterns that make websites look AI-generated, and what to do instead |
+
+### Client websites
+
+| Site | For |
+| --- | --- |
+| [Oris Orthodontic](https://github.com/faisaln-source/oris-demo) | Orthodontic and aligner clinic, with treatments pages, blog and SEO sitemap |
+| [White Smile Dental](https://github.com/faisaln-source/white-smile-dental) | Super speciality dental clinic |
+| [Wedmanthra](https://github.com/faisaln-source/wedmanthra-demo) | Bridal dress and ornament rental |
+
+### Earlier projects
+
+[DevTinder](https://github.com/faisaln-source/devTinder) ([UI](https://github.com/faisaln-source/devTinder-ui)) · MERN developer matchmaking  
+[Family Tracker](https://github.com/faisaln-source/Family-Tracker) · family tree with Excel import  
+[Ration Shop](https://github.com/faisaln-source/ration-shop) · Ionic + Angular mobile app with SQLite  
+[Job Tracker](https://github.com/faisaln-source/job-tracker) · Angular + Express
+
 ### What I work with
 
 | Area | Tools |
 | --- | --- |
-| **Frontend** | Angular, React, TypeScript, JavaScript, RxJS, HTML5, CSS3, Tailwind CSS, Bootstrap, Chart.js |
-| **Backend** | Node.js, Express.js, GraphQL, JWT auth |
-| **Data** | MongoDB, MySQL |
-| **Testing** | Jasmine, Cypress |
-| **Workflow** | Git, GitHub, GitLab, npm, Jira |
-
-### Selected work
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**Restaurant POS**](https://github.com/faisaln-source/restaurant-pos) | Point-of-sale system for restaurants: billing, kitchen tickets, desktop and Android apps with auto-updates | TypeScript, React, Node.js |
-| [**Noah**](https://github.com/faisaln-source/noah) | Local gaming video editor with AI captions, highlight review and FFmpeg exports | TypeScript |
-| [**DevTinder**](https://github.com/faisaln-source/devTinder) | Developer matchmaking app, [API](https://github.com/faisaln-source/devTinder) + [UI](https://github.com/faisaln-source/devTinder-ui) | MERN |
-| [**Wavify**](https://github.com/faisaln-source/Wavify) | Music streaming web app for listening to free music | TypeScript |
-| [**Job Tracker**](https://github.com/faisaln-source/job-tracker) | Track job applications and their status | Angular, SCSS |
+| **Frontend** | Angular, React, TypeScript, RxJS, Redux Toolkit, Tailwind CSS, Next.js |
+| **Backend** | Node.js, Express, ASP.NET Core, GraphQL, JWT auth |
+| **Data** | MongoDB, PostgreSQL, MySQL, SQLite, Supabase |
+| **Apps** | Tauri (desktop), Ionic and Capacitor (Android) |
+| **Media and AI** | FFmpeg, Claude Code skills, AI-assisted workflows |
+| **Testing and workflow** | Jasmine, Cypress, Git, GitHub, GitLab, Jira |
 
 ### GitHub activity
 
