@@ -19,7 +19,7 @@ I build production web, desktop and mobile apps, from a restaurant point-of-sale
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**Restaurant POS**](https://github.com/faisaln-source/restaurant-pos) | Point-of-sale for restaurants: billing, kitchen tickets, desktop and Android apps with signed auto-updates and licensing | TypeScript, React, Node.js, Tauri, Capacitor |
+| [**Restaurant POS**](https://restaurant-pos-wavify1.vercel.app) | Point-of-sale for restaurants: billing, kitchen tickets, desktop and Android apps with signed auto-updates and licensing. Source is private; [releases](https://github.com/faisaln-source/restaurant-pos-releases) are public | TypeScript, React, Node.js, Tauri, Capacitor |
 | [**Noah**](https://github.com/faisaln-source/noah) | Local video editor for gaming recordings: highlight review, timeline, AI captions, FFmpeg exports | TypeScript, React, Express |
 | [**Wavify**](https://github.com/faisaln-source/Wavify) | Music streaming web app | ASP.NET Core, TypeScript |
 
