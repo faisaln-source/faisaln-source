@@ -20,7 +20,7 @@ I build production web, desktop and mobile apps, from a restaurant point-of-sale
 My own freelance software studio. I build and sell software for small businesses and clinics:
 ClinicDesk dental clinic software, POS and billing systems, business websites, web apps and ATS resumes.
 
-**[www.makewise.co.in](https://www.makewise.co.in)** · [Website source](https://github.com/faisaln-source/website)
+**[www.makewise.co.in](https://www.makewise.co.in)**
 
 ---
 
