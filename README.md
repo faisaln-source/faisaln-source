@@ -15,11 +15,19 @@ I build production web, desktop and mobile apps, from a restaurant point-of-sale
 
 ---
 
+### My business: [Makewise](https://www.makewise.co.in)
+
+My own freelance software studio. I build and sell software for small businesses and clinics:
+ClinicDesk dental clinic software, POS and billing systems, business websites, web apps and ATS resumes.
+
+**[www.makewise.co.in](https://www.makewise.co.in)** · [Website source](https://github.com/faisaln-source/website)
+
+---
+
 ### Products
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**Makewise**](https://www.makewise.co.in) | My software studio: ATS resumes, business websites, web apps, POS and ClinicDesk dental software. [Source](https://github.com/faisaln-source/website) | Next.js, React, TypeScript |
 | [**Restaurant POS**](https://restaurant-pos-wavify1.vercel.app) | Point-of-sale for restaurants: billing, kitchen tickets, desktop and Android apps with signed auto-updates and licensing. Source is private; [releases](https://github.com/faisaln-source/restaurant-pos-releases) are public | TypeScript, React, Node.js, Tauri, Capacitor |
 | [**Noah**](https://github.com/faisaln-source/noah) | Local video editor for gaming recordings: highlight review, timeline, AI captions, FFmpeg exports | TypeScript, React, Express |
 | [**Wavify**](https://github.com/faisaln-source/Wavify) | Music streaming web app | ASP.NET Core, TypeScript |
